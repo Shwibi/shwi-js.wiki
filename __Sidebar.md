@@ -2,4 +2,4 @@
 
 ## Notes
 
-The latest stable version is `0.0.3` with the addition of [Parser](/Parser).
+The latest stable version is `0.0.3` with the addition of [Parser](Parser).
