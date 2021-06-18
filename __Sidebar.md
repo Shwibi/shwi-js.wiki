@@ -16,6 +16,7 @@
 
 ### `18/June/2021`
 
+Released `v0.0.3`
 Released `v0.0.3-alpha.2`\
 Added Parser \
 Fixed sjs

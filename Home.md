@@ -1,4 +1,4 @@
-# shwi-js @0.0.3-alpha.2
+# shwi-js @0.0.3
 
 ## Installation
 
@@ -20,7 +20,7 @@ Just require the shwi js module, and get to coding!
 
 ## Feature list
 
-Latest update: `0.0.3-alpha.2`
+Latest update: `0.0.3`
 
 1. Main class that can be extended by all your other classes.
 
