@@ -26,7 +26,10 @@ To parse sjs, just use the `Parser` (static) class. It is marked as depracated b
 
 ```js
 const { Sandbox } = require("shwi-js");
-const parsed_data = Sandbox.Parser.Parse("absolute path to file");
+Sandbox.Parser.Parse("absolute path to file", function(error, dataObject) {
+  if(error) return console.log(error);
+  console.log(dataObject);
+});
 // Parsed data will be a javascript object
 {
   my_name: "Shwibi",
