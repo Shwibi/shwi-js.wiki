@@ -4,6 +4,7 @@
 
 The latest **STABLE** version is `0.0.3` with the addition of [Parser](Parser). 
 
+: `v0.0.4-alpha.6` fix parser \
 : `v0.0.4-alpha.5` npm update \
 : `v0.0.4-alpha.4` (No additions except documentation edits) \
 : `v0.0.4-alpha.2` Added tank, props, and functions. \
