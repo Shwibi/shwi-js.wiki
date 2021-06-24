@@ -1,4 +1,4 @@
-# shwi-js @0.0.4-alpha.4
+# shwi-js @0.0.4-alpha.5
 
 ## Installation
 
