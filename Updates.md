@@ -2,6 +2,7 @@
 
 ## Latest Version
 
+`24062021@1116:v0.0.4` \
 `24062021@1104:v0.0.4-alpha.6` \
 `24062021@1040:v0.0.4-alpha.5` \
 `24082021@1033:v0.0.4-alpha.4` \
@@ -9,6 +10,12 @@
 `18062021@1331:v0.0.4-alpha.1`
 
 ## `24/June/2021`
+
+@1116: Released `v0.0.4` \
+: Stable Tank \
+: Fix Parser \
+: Added Tank documentation [here](Tank) \
+: Published to npm
 
 @1105: Fix parser
 
