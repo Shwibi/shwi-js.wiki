@@ -2,12 +2,17 @@
 
 ## Latest Version
 
+`24082021@1033:v0.0.4-alpha.4` \
 `24062021@1023:v0.0.4-alpha.2` \
 `18062021@1331:v0.0.4-alpha.1`
 
 ## `24/June/2021`
 
-@1023: Published version \
+@1033: Updated wiki and readme \
+: Fixed links \
+: Fixed title
+
+@1023: Published version v0.0.4-alpha.2 \
 : Added Tank \
 : Added Reserved Characters Reg \
 : Added Reserved Words Array \
