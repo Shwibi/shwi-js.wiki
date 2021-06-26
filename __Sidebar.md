@@ -4,6 +4,7 @@
 
 The latest **STABLE** version is `0.0.4` with the addition of [Tank](Tank), Reserved*, and SqueezeString. 
 
+: `v0.0.5-beta` Released, countdown docs \
 : `v0.0.4` Released \
 : `v0.0.4-alpha.6` fix parser \
 : `v0.0.4-alpha.5` npm update \

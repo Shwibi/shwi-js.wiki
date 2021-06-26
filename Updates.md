@@ -2,12 +2,21 @@
 
 ## Latest Version
 
+`26062021@0953:v0.0.5-beta` \
 `24062021@1116:v0.0.4` \
 `24062021@1104:v0.0.4-alpha.6` \
 `24062021@1040:v0.0.4-alpha.5` \
 `24082021@1033:v0.0.4-alpha.4` \
 `24062021@1023:v0.0.4-alpha.2` \
 `18062021@1331:v0.0.4-alpha.1`
+
+## `26/June/2021`
+
+@0953: Release `v0.0.5-beta` \
+: Added docs for countdown \
+: Countdown \
+: Kill \
+: Int Array generators
 
 ## `24/June/2021`
 
