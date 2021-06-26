@@ -84,19 +84,18 @@ Latest feature update: `0.0.5-beta.2`
 
 10. Integer Array Generators `shwijs#GenIntArray(from, to, additive?)`
 
-   Now you can generate integers from a set start point to another! Optionally, you can also specify additive property, i.e., how much should each integer be incremented from
-   the last one. \
-   There is also `shwijs#GenOddIntArray(from, to)` and `shwijs#GenEvenIntArray(from, to)` which are pretty self explanatory.
+    Now you can generate integers from a set start point to another! Optionally, you can also specify additive property, i.e., how much should each integer be incremented from the last one. \
+    There is also `shwijs#GenOddIntArray(from, to)` and `shwijs#GenEvenIntArray(from, to)` which are pretty self explanatory.
 
 11. Kill function
 
-   For times when you get errors which need the app to be shut down, or just for some reason you want to shut down the app, you can use the `shwijs#Kill(time_in_seconds)` function! \
-   As it suggests, it will kill the entire node app process in said time (default to 5 seconds). It will also continuously log a warning saying how much time is left until the process is killed off.
+    For times when you get errors which need the app to be shut down, or just for some reason you want to shut down the app, you can use the `shwijs#Kill(time_in_seconds)` function! \
+    As it suggests, it will kill the entire node app process in said time (default to 5 seconds). It will also continuously log a warning saying how much time is left until the process is killed off.
 
 12. Countdown
 
-   A brand new feature is the countdown! Available from `v0.0.5-alpha.1` and up. This will count down for certain time, calling your callback function each second with the time elapsed and the remaining time (and error, if any) every time! \
-   [View docs](Countdown)
+    A brand new feature is the countdown! Available from `v0.0.5-alpha.1` and up. This will count down for certain time, calling your callback function each second with the time elapsed and the remaining time (and error, if any) every time! \
+    [View docs](Countdown)
 
 ## Props
 
