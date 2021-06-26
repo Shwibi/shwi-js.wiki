@@ -2,7 +2,8 @@
 
 ## Notes
 
-The latest **STABLE** version is `0.0.4` with the addition of [Tank](Tank), Reserved*, and SqueezeString. 
+The latest **STABLE** version is `v0.0.4` with the addition of [Tank](Tank), Reserved*, and SqueezeString. \
+The latest version (**MIGHT BE UNSTABLE**) is `v0.0.5-beta.2` with the fix of [Tank](Tank) and `v0.0.5-alpha` with addition of [Countdown](Countdown) and Generating integer arrays
 
 : `v0.0.5-beta` Released, countdown docs \
 : `v0.0.4` Released \

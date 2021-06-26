@@ -2,6 +2,7 @@
 
 ## Latest Version
 
+`26062021@1006:v0.0.5-beta.2` \
 `26062021@0953:v0.0.5-beta` \
 `24062021@1116:v0.0.4` \
 `24062021@1104:v0.0.4-alpha.6` \
@@ -11,6 +12,9 @@
 `18062021@1331:v0.0.4-alpha.1`
 
 ## `26/June/2021`
+
+@1006: Release `v0.0.5-beta.2` \
+: Fixed tank
 
 @0953: Release `v0.0.5-beta` \
 : Added docs for countdown \
