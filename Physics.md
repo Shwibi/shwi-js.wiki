@@ -4,8 +4,7 @@ New, better, improved physics!
 
 ## Index
 
-[Installation](#installation) \
-[Usage](#usage) \
+[Installation](Home) \
 [Angle](#angle) \
 [Vector](#vector) \
 [PhysicsBody](#physicsbody)
