@@ -1,4 +1,4 @@
-# shwi-js @1.0.0
+# shwi-js @1.1.0
 
 ## Installation
 
@@ -98,12 +98,12 @@ Latest feature update: `0.0.5-beta.2`
     [View docs](Countdown)
 
 13. Physics
-    You can now use basic physics using shwi-js! It includes a basic position and velocity and force and acceleration engine, a physics body class, a position and an angle class! \
-    Apply forces and move the bodies. \
+    You can now use basic physics using shwi-js! It includes a basic position and velocity engine, a physics body class, a position and an angle class! \
     Move a body with a constant velocity. \
     Calculate resultants and componenets of vectors. \
     Convert angles to radians or degrees. \
-    Play around with physics planes and invent your own classes to go with the engine!
+    Play around with physics planes and invent your own classes to go with the engine! \
+    [View docs](Physics)
 
 ## Props
 

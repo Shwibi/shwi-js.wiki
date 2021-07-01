@@ -8,6 +8,7 @@ Feel free to open an [Issue](https://github.com/Shwibi/shwi-js/issues) if you fi
 
 The latest **STABLE** version is `v1.0.0` with the addition of [Physics\*](Home).
 
+: `v1.1.0` Released [new Physics](Physics)
 : `v0.0.5-beta.2` Released something \
 : `v0.0.5-beta` Released, countdown docs \
 : `v0.0.4` Released \

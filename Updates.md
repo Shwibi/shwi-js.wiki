@@ -2,6 +2,7 @@
 
 ## Latest Version
 
+`01082021@2312:v1.1.0` \
 `26062021@1006:v0.0.5-beta.2` \
 `26062021@0953:v0.0.5-beta` \
 `24062021@1116:v0.0.4` \
@@ -10,6 +11,13 @@
 `24082021@1033:v0.0.4-alpha.4` \
 `24062021@1023:v0.0.4-alpha.2` \
 `18062021@1331:v0.0.4-alpha.1`
+
+## `01/July/2021`
+
+@2312: Released new Physics \
+: Marked old as depracated \
+: Added Physics docs \
+: Angle, Vector, PhysicsBody
 
 ## `26/June/2021`
 
@@ -46,6 +54,7 @@
 : Added Squeeze string function \
 : Update Parser - Add squeezer \
 : Update Main - Add Raw Log
+
 ## `18/June/2021`
 
 @1331: Created updates \
